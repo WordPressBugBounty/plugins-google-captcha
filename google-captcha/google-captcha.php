@@ -6,7 +6,7 @@ Description: Protect WordPress website forms from spam entries with Google Captc
 Author: BestWebSoft
 Text Domain: google-captcha
 Domain Path: /languages
-Version: 2.0
+Version: 2.1
 Author URI: https://bestwebsoft.com/
 License: GPLv3 or later
  */
@@ -123,7 +123,7 @@ if ( ! function_exists( 'gglcptch_init' ) ) {
 		}
 
 		/* Function check if plugin is compatible with current WP version */
-		bws_wp_min_version_check( plugin_basename( __FILE__ ), $gglcptch_plugin_info, '4.5' );
+		bws_wp_min_version_check( plugin_basename( __FILE__ ), $gglcptch_plugin_info, '6.5' );
 
 		$is_user_edit_page = isset( $pagenow ) && 'user-edit.php' === $pagenow;
 		$is_admin          = is_admin() && ( ! defined( 'DOING_AJAX' ) || ! $is_user_edit_page );

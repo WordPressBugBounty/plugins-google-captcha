@@ -3,8 +3,8 @@ Contributors: bestwebsoft
 Donate link: https://bestwebsoft.com/donate/
 Tags: anti-spam security, antispam, recaptcha, captcha, captha, Invisible reCaptcha, Invisible captcha, Invisibl reCaptcha, comment, cpatcha, google catcha, Invisible re captcha, recaptcha version3
 Requires at least: 6.5
-Tested up to: 7.1
-Stable tag: 2.0
+Tested up to: 7.1.4
+Stable tag: 2.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -302,6 +302,10 @@ Please make sure that the problem hasn't been discussed yet on our forum (<https
 8. reCaptcha Allow List page.
 
 == Changelog ==
+
+= V2.1 - 12.11.2026 =
+* Update : All functionality was updated for WordPress 7.1.4.
+* Bugfix : Minor bugs fixed.
 
 = V2.0 - 30.10.2026 =
 * Update : BWS Panel section was updated.
@@ -705,6 +709,10 @@ Please make sure that the problem hasn't been discussed yet on our forum (<https
 * NEW : Ability to add Google Captcha (reCAPTCHA) into standard forms was added.
 
 == Upgrade Notice ==
+
+= V2.1 =
+* The compatibility with new WordPress version updated.
+* Bug fixed.
 
 = V2.0 =
 * The compatibility with new WordPress version updated.

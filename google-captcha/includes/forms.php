@@ -652,7 +652,10 @@ if ( ! function_exists( 'gglcptch_validate_password' ) ) {
 			$gglcptch_options = get_option( 'gglcptch_options' );
 		}  
 	
-		$pattern = '/^[a-zA-Z\d\!\@\#\$\%\^\&\*\(\)\-\_\[\]\{\}\<\>\~\`\+\=\,\.\;\:\/\?\|\'\"\\]{' . $gglcptch_options['fsp_length'] . ',}$/';
+		$pattern = '/^[a-zA-Z\d\!\@\#\$\%\^\&\*\(\)\-\_\[\]\{\}\<\>\~\`\+\=\,\.\;\:\/\?\|\'\"]{' . $gglcptch_options['fsp_length'] . ',}$/';
+		error_log( print_r( strlen( $password ), true ) . PHP_EOL, 3, dirname( __FILE__ ) . '/error.log' );
+		error_log( print_r( $gglcptch_options['fsp_length'], true ) . PHP_EOL, 3, dirname( __FILE__ ) . '/error.log' );
+		error_log( print_r( (int)preg_match( $pattern, $password ), true ) . PHP_EOL, 3, dirname( __FILE__ ) . '/error.log' );
 	
 		if ( strlen( $password ) < $gglcptch_options['fsp_length'] || ! preg_match( $pattern, $password ) ) {
 			return false;
